@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Murzendi, pizzeria al taglio e tonde a Marrubiu (bozza)</title>
+  <meta name="description" content="Murzendi, pizzeria al taglio e tonde in via Trento 27 a Marrubiu. Menu, orari e contatti. Bozza non ufficiale preparata da Mockly.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#120A07">
+  <script>
+    /* classe js + apertura a nastro: solo se in cima alla pagina e senza reduced-motion; rete di sicurezza a 3,2 s */
+    (function(d){
+      d.classList.add('js');
+      var ok=!matchMedia('(prefers-reduced-motion: reduce)').matches && (window.scrollY||0)<40 && !location.hash;
+      if(ok){d.classList.add('stampa');setTimeout(function(){d.classList.remove('stampa')},3200)}
+    })(document.documentElement);
+  </script>
+  <link rel="preload" href="fonts/big-shoulders-display-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/courier-prime-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="salta" href="#menu">Vai al menu</a>
+
+  <!-- Testata: la stampante. Il nastro scorre sotto di lei. -->
+  <header class="testa" id="testa">
+    <p class="bozza" role="note">Bozza non ufficiale preparata da Mockly: non è il sito ufficiale di Murzendi</p>
+    <div class="testa__riga">
+      <a class="marchio" href="#inizio" aria-label="Murzendi, torna all'inizio"><span class="led" aria-hidden="true"></span>Murzendi</a>
+      <nav class="testa__nav" aria-label="Sezioni"><a href="#menu">Menu</a><a href="#prenota">Prenota</a><a href="#orari">Orari</a><a href="#dove">Dove</a></nav>
+      <a class="tasto tasto--brace testa__chiama" href="tel:+393770882035"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>Chiama</a>
+    </div>
+  </header>
+
+  <div class="scena">
+
+    <!-- Pannello sul muro (solo desktop) -->
+    <aside class="pannello" aria-label="In vista">
+      <div class="cornice" aria-hidden="true">
+        <div class="foto" data-foto="0"><img class="foto__ht" src="foto/mezzatinta-tonno-basilico.webp" width="900" height="900" alt="" decoding="async"><img class="foto__col" src="foto/crop-tonno-basilico.webp" width="900" height="900" alt="" decoding="async"><span class="foto__scan" aria-hidden="true"></span></div><div class="foto" data-foto="1"><img class="foto__ht" src="foto/mezzatinta-salamino.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><img class="foto__col" src="foto/crop-salamino.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><span class="foto__scan" aria-hidden="true"></span></div><div class="foto" data-foto="2"><img class="foto__ht" src="foto/mezzatinta-alici.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><img class="foto__col" src="foto/crop-alici.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><span class="foto__scan" aria-hidden="true"></span></div><div class="foto" data-foto="3"><img class="foto__ht" src="foto/mezzatinta-broccoli.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><img class="foto__col" src="foto/crop-broccoli.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><span class="foto__scan" aria-hidden="true"></span></div><div class="foto" data-foto="4"><img class="foto__ht" src="foto/mezzatinta-pomodori-secchi.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><img class="foto__col" src="foto/crop-pomodori-secchi.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><span class="foto__scan" aria-hidden="true"></span></div>
+      </div>
+      <p class="p-stato" aria-hidden="true"><span class="p-stato__parola" data-stato-parola></span><span class="p-stato__testo" data-stato-testo></span></p>
+      <div class="p-cassa">
+        <p class="p-cassa__tot" data-cassa-riga hidden><span data-n>0</span> pezzi · <span data-tot>0,00 €</span></p>
+        <div class="p-cassa__tasti">
+          <a class="tasto tasto--brace" href="tel:+393770882035" data-vuoto-tasto><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>Chiama</a>
+          <a class="tasto tasto--carta" href="https://wa.me/393770882035" data-invia><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.7 12.9l-.4-.2-2 .5.5-1.9-.2-.4A7 7 0 0 1 12 5z" fill="currentColor"/></svg>WhatsApp</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Il nastro -->
+    <main class="nastro" id="inizio">
+
+      <!-- Intestazione dello scontrino -->
+      <section class="blocco blocco--testa" aria-labelledby="titolo" data-foto="0">
+        <h1 class="titolo" id="titolo"><span class="sr-only">Murzendi, </span><span class="titolo__t">Murzendi</span><span class="sr-only">, pizzeria al taglio e tonde a Marrubiu</span></h1>
+        <div class="intest-riga">
+          <p class="intest"><b>Pizzeria al taglio e tonde</b><br>Via Trento 27, 09094 Marrubiu (OR)<br><a href="tel:+393770882035">Tel. 377 088 2035</a></p>
+          <img class="logo-timbro" src="foto/logo.png" alt="" width="360" height="283">
+        </div>
+        <p class="data-ora" aria-hidden="true"><span data-ora></span></p>
+        <p class="stato" id="stato" role="status">
+          <span class="stato__parola" data-stato-parola></span>
+          <span class="stato__testo" data-stato-testo>Aperto da martedì a domenica, dalle 18:00 alle 21:30</span>
+        </p>
+        <p class="penna">Due fratelli, un piccolo paese, tanta passione.</p>
+        <div class="tasti">
+          <a class="tasto tasto--brace" href="tel:+393770882035"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>Chiama</a>
+          <a class="tasto tasto--forno" href="https://wa.me/393770882035"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.7 12.9l-.4-.2-2 .5.5-1.9-.2-.4A7 7 0 0 1 12 5z" fill="currentColor"/></svg>Scrivi su WhatsApp</a>
+        </div>
+        <div class="foto foto--riga" data-foto="0"><img class="foto__ht" src="foto/mezzatinta-tonno-basilico.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><img class="foto__col" src="foto/crop-tonno-basilico.webp" width="900" height="900" alt="Pizza tonda con tonno, pomodorini e basilico su un tagliere di legno, accanto a un boccale di birra" loading="lazy" decoding="async"><span class="foto__scan" aria-hidden="true"></span></div>
+      </section>
+
+      <!-- MENU -->
+      <div class="menu" id="menu">
+        <section class="blocco" aria-labelledby="g-taglio" data-foto="1">
+          <div class="taglio" aria-hidden="true"><svg class="forbici" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.7 20 18M8.5 16.3 20 6"/></svg><span class="taglio__linea"></span></div>
+          <h2 class="gtitolo" id="g-taglio">Pizzette al taglio</h2>
+          <p class="penna penna--nota">Tutte senza lattosio e base margherita. Base bianca su ordinazione.</p>
+          <div class="foto foto--riga" data-foto="1"><img class="foto__ht" src="foto/mezzatinta-salamino.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><img class="foto__col" src="foto/crop-salamino.webp" width="900" height="900" alt="Pizza con salamino, formaggio fresco e basilico su un piano di marmo verde, accanto a una birra" loading="lazy" decoding="async"><span class="foto__scan" aria-hidden="true"></span></div>
+          <ul class="righe"><li class="riga" data-id="margherita" data-nome="Margherita" data-p="240">
+  <div class="riga__top"><h3 class="riga__nome"><span>Margherita</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="2.40">2,40 €</data></div>
+  <p class="riga__desc">Pomodoro, mozzarella, olio evo</p>
+  <div class="riga__sotto"><p class="riga__all">Allergeni: latte, glutine</p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Margherita" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Margherita"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="4formaggi" data-nome="4 formaggi" data-p="290">
+  <div class="riga__top"><h3 class="riga__nome"><span>4 formaggi</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="2.90">2,90 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all">Allergeni: glutine, latte</p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli 4 formaggi" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi 4 formaggi"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="crudo" data-nome="Prosciutto crudo, rucola, scaglie di grana" data-p="340">
+  <div class="riga__top"><h3 class="riga__nome"><span>Prosciutto crudo, rucola, scaglie di grana</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="3.40">3,40 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all">Allergeni: glutine, latte, solfiti</p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Prosciutto crudo, rucola, scaglie di grana" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Prosciutto crudo, rucola, scaglie di grana"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="capricciosa" data-nome="Capricciosa" data-p="340">
+  <div class="riga__top"><h3 class="riga__nome"><span>Capricciosa</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="3.40">3,40 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all">Allergeni: glutine, latte, solfiti</p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Capricciosa" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Capricciosa"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="cotto-funghi" data-nome="Prosciutto cotto &amp; funghi trifolati" data-p="290">
+  <div class="riga__top"><h3 class="riga__nome"><span>Prosciutto cotto &amp; funghi trifolati</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="2.90">2,90 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all">Allergeni: glutine, latte, solfiti</p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Prosciutto cotto &amp; funghi trifolati" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Prosciutto cotto &amp; funghi trifolati"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="mortadella" data-nome="Mortadella, crema di pecorino" data-p="290">
+  <div class="riga__top"><h3 class="riga__nome"><span>Mortadella, crema di pecorino</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="2.90">2,90 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all">Allergeni: glutine, latte, pistacchio</p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Mortadella, crema di pecorino" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Mortadella, crema di pecorino"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="melanzane" data-nome="Melanzane fritte, zucchine fritte" data-p="290">
+  <div class="riga__top"><h3 class="riga__nome"><span>Melanzane fritte, zucchine fritte</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="2.90">2,90 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all">Allergeni: glutine, latte</p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Melanzane fritte, zucchine fritte" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Melanzane fritte, zucchine fritte"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="tonno" data-nome="Tonno &amp; cipolle caramellate" data-p="290">
+  <div class="riga__top"><h3 class="riga__nome"><span>Tonno &amp; cipolle caramellate</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="2.90">2,90 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all">Allergeni: glutine, latte, pesce</p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Tonno &amp; cipolle caramellate" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Tonno &amp; cipolle caramellate"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="wurstel" data-nome="Würstel, patatine fritte" data-p="290">
+  <div class="riga__top"><h3 class="riga__nome"><span>Würstel, patatine fritte</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="2.90">2,90 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all">Allergeni: glutine, soia, latte</p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Würstel, patatine fritte" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Würstel, patatine fritte"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="salsiccia" data-nome="Salsiccia secca, crema pecorino" data-p="290">
+  <div class="riga__top"><h3 class="riga__nome"><span>Salsiccia secca, crema pecorino</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="2.90">2,90 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all">Allergeni: glutine, latte, solfiti</p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Salsiccia secca, crema pecorino" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Salsiccia secca, crema pecorino"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="zucchine-mortadella" data-nome="Zucchine fritte &amp; mortadella" data-p="290">
+  <div class="riga__top"><h3 class="riga__nome"><span>Zucchine fritte &amp; mortadella</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="2.90">2,90 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all">Allergeni: glutine, latte</p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Zucchine fritte &amp; mortadella" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Zucchine fritte &amp; mortadella"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="guanciale" data-nome="Guanciale, scaglie di grana, cipolla caramellata" data-p="340">
+  <div class="riga__top"><h3 class="riga__nome"><span>Guanciale, scaglie di grana, cipolla caramellata</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="3.40">3,40 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all">Allergeni: glutine, latte, solfiti</p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Guanciale, scaglie di grana, cipolla caramellata" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Guanciale, scaglie di grana, cipolla caramellata"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="secchi" data-nome="Pomodori secchi, acciughe, capperi, olive nere, rucola" data-p="290">
+  <div class="riga__top"><h3 class="riga__nome"><span>Pomodori secchi, acciughe, capperi, olive nere, rucola</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="2.90">2,90 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all">Allergeni: glutine, latte, pesce</p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Pomodori secchi, acciughe, capperi, olive nere, rucola" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Pomodori secchi, acciughe, capperi, olive nere, rucola"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="speciale" data-nome="Pizza speciale del giorno" data-p="380">
+  <div class="riga__top"><h3 class="riga__nome"><span>Pizza speciale del giorno</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="3.80">3,80 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all"></p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Pizza speciale del giorno" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Pizza speciale del giorno"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li></ul>
+        </section>
+
+        <section class="blocco" aria-labelledby="g-componi" data-foto="2">
+          <div class="taglio" aria-hidden="true"><svg class="forbici" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.7 20 18M8.5 16.3 20 6"/></svg><span class="taglio__linea"></span></div>
+          <h2 class="gtitolo" id="g-componi">Componi la tua pizzetta</h2>
+          <div class="foto foto--riga" data-foto="2"><img class="foto__ht" src="foto/mezzatinta-alici.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><img class="foto__col" src="foto/crop-alici.webp" width="900" height="900" alt="Pizza con alici, formaggio fresco e olive nere su un tagliere di legno, accanto a un boccale di birra" loading="lazy" decoding="async"><span class="foto__scan" aria-hidden="true"></span></div>
+          <ul class="righe"><li class="riga" data-id="classica" data-nome="Margherita classica" data-p="240">
+  <div class="riga__top"><h3 class="riga__nome"><span>Margherita classica</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="2.40">2,40 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all"></p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Margherita classica" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Margherita classica"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="due-gusti" data-nome="Condita con due gusti" data-p="290" data-cond="1">
+  <div class="riga__top"><h3 class="riga__nome"><span>Condita con due gusti</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="2.90">2,90 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all"></p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Condita con due gusti" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Condita con due gusti"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="tre-gusti" data-nome="Condita con tre gusti" data-p="340" data-cond="1">
+  <div class="riga__top"><h3 class="riga__nome"><span>Condita con tre gusti</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="3.40">3,40 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all"></p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Condita con tre gusti" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Condita con tre gusti"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li></ul>
+          <h3 class="ing-titolo">Gli ingredienti tra cui scegliere</h3>
+          <p class="ing">prosciutto crudo <span class="sl" aria-hidden="true">/</span> guanciale <span class="sl" aria-hidden="true">/</span> mortadella <span class="sl" aria-hidden="true">/</span> prosciutto cotto <span class="sl" aria-hidden="true">/</span> salsiccia secca <span class="sl" aria-hidden="true">/</span> olive <span class="sl" aria-hidden="true">/</span> cipolle caramellate <span class="sl" aria-hidden="true">/</span> pomodori secchi <span class="sl" aria-hidden="true">/</span> funghi champignon trifolati <span class="sl" aria-hidden="true">/</span> crema pecorino <span class="sl" aria-hidden="true">/</span> würstel <span class="sl" aria-hidden="true">/</span> patate fritte <span class="sl" aria-hidden="true">/</span> rucola <span class="sl" aria-hidden="true">/</span> capperi <span class="sl" aria-hidden="true">/</span> acciughe <span class="sl" aria-hidden="true">/</span> tonno <span class="sl" aria-hidden="true">/</span> grana padano <span class="sl" aria-hidden="true">/</span> melanzane fritte <span class="sl" aria-hidden="true">/</span> zucchine fritte</p>
+        </section>
+
+        <section class="blocco" aria-labelledby="g-aperitivo" data-foto="3">
+          <div class="taglio" aria-hidden="true"><svg class="forbici" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.7 20 18M8.5 16.3 20 6"/></svg><span class="taglio__linea"></span></div>
+          <div class="foto foto--riga" data-foto="3"><img class="foto__ht" src="foto/mezzatinta-broccoli.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><img class="foto__col" src="foto/crop-broccoli.webp" width="900" height="900" alt="Pizza bianca con broccoli e olive nere su un tagliere, accanto a un calice di vino bianco" loading="lazy" decoding="async"><span class="foto__scan" aria-hidden="true"></span></div>
+          <ul class="righe righe--tagliando">
+            <li class="riga riga--tagliando" data-id="aperitivo" data-nome="Aperitivo" data-p="1500">
+              <h2 class="gtitolo gtitolo--tag" id="g-aperitivo">Aperitivo</h2>
+              <p class="tag__prezzo"><data value="15">15 €</data></p>
+              <ul class="tag__lista"><li>Pizze speciali del giorno</li><li>Frittini misti</li><li>Chips croccantissime</li><li>2 drink a scelta</li></ul>
+              <div class="riga__sotto"><p class="riga__all"></p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Aperitivo" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Aperitivo"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="blocco" aria-labelledby="g-stuzz" data-foto="4">
+          <div class="taglio" aria-hidden="true"><svg class="forbici" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.7 20 18M8.5 16.3 20 6"/></svg><span class="taglio__linea"></span></div>
+          <h2 class="gtitolo" id="g-stuzz">Stuzzicherie</h2>
+          <div class="foto foto--riga" data-foto="4"><img class="foto__ht" src="foto/mezzatinta-pomodori-secchi.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><img class="foto__col" src="foto/crop-pomodori-secchi.webp" width="900" height="900" alt="Pizza con tonno e pomodori secchi su un tagliere, accanto a un calice di vino bianco" loading="lazy" decoding="async"><span class="foto__scan" aria-hidden="true"></span></div>
+          <ul class="righe"><li class="riga" data-id="patatine" data-nome="Patatine fritte" data-p="300">
+  <div class="riga__top"><h3 class="riga__nome"><span>Patatine fritte</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="3.00">3,00 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all"></p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Patatine fritte" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Patatine fritte"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="rondella" data-nome="Patatine fritte a rondella speziate" data-p="350">
+  <div class="riga__top"><h3 class="riga__nome"><span>Patatine fritte a rondella speziate</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="3.50">3,50 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all"></p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Patatine fritte a rondella speziate" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Patatine fritte a rondella speziate"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="cheddar" data-nome="Patatine cheddar e cipolla croccante" data-p="450">
+  <div class="riga__top"><h3 class="riga__nome"><span>Patatine cheddar e cipolla croccante</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="4.50">4,50 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all"></p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Patatine cheddar e cipolla croccante" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Patatine cheddar e cipolla croccante"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="box-fritti" data-nome="Box fritti" data-p="400">
+  <div class="riga__top"><h3 class="riga__nome"><span>Box fritti</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="4.00">4,00 €</data></div>
+  <p class="riga__desc">3 arancini, 3 mozzarelline, 3 melanzane e provola</p>
+  <div class="riga__sotto"><p class="riga__all"></p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Box fritti" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Box fritti"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga riga--fissa">
+  <div class="riga__top"><h3 class="riga__nome"><span>Dolce della settimana</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo">3,50 / 4 €</data></div>
+  
+</li></ul>
+          <h2 class="gtitolo gtitolo--secondo" id="g-bibite">Bibite</h2>
+          <ul class="righe"><li class="riga" data-id="acqua" data-nome="Acqua 0,5 l" data-p="100">
+  <div class="riga__top"><h3 class="riga__nome"><span>Acqua 0,5 l</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="1.00">1,00 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all"></p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Acqua 0,5 l" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Acqua 0,5 l"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="acqua-gas" data-nome="Acqua gassata 0,5 l" data-p="130">
+  <div class="riga__top"><h3 class="riga__nome"><span>Acqua gassata 0,5 l</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="1.30">1,30 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all"></p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Acqua gassata 0,5 l" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Acqua gassata 0,5 l"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="lattina" data-nome="Bibite in lattina 33 cl" data-p="250">
+  <div class="riga__top"><h3 class="riga__nome"><span>Bibite in lattina 33 cl</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="2.50">2,50 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all"></p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Bibite in lattina 33 cl" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Bibite in lattina 33 cl"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li><li class="riga" data-id="birra" data-nome="Birra 33 cl" data-p="300">
+  <div class="riga__top"><h3 class="riga__nome"><span>Birra 33 cl</span></h3><span class="riga__guida" aria-hidden="true"></span><data class="riga__prezzo" value="3.00">3,00 €</data></div>
+  
+  <div class="riga__sotto"><p class="riga__all"></p><div class="segna"><button type="button" class="segna__btn segna__meno" aria-label="Togli Birra 33 cl" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12"/></svg></button><span class="segna__conta" aria-hidden="true"></span><span class="sr-only segna__sr" aria-live="polite"></span><button type="button" class="segna__btn segna__piu" aria-label="Aggiungi Birra 33 cl"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12M10 4v12"/></svg></button></div></div>
+</li></ul>
+        </section>
+
+        <!-- Il conto della comanda -->
+        <section class="blocco blocco--conto" aria-labelledby="g-conto" data-foto="4">
+          <div class="taglio" aria-hidden="true"><svg class="forbici" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.7 20 18M8.5 16.3 20 6"/></svg><span class="taglio__linea"></span></div>
+          <h2 class="gtitolo" id="g-conto">La tua comanda</h2>
+          <p class="conto__vuoto" data-vuoto>Tocca il «+» accanto a una voce: il cameriere la segna. Poi mandi la comanda a Murzendi su WhatsApp.</p>
+          <ol class="conto__lista" data-lista aria-live="polite"></ol>
+          <p class="conto__tot"><span class="conto__tot-l">Totale</span><span class="conto__tot-v" data-tot>0,00 €</span></p>
+          <div class="tasti tasti--conto">
+            <a class="tasto tasto--brace" href="https://wa.me/393770882035" data-invia><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.7 12.9l-.4-.2-2 .5.5-1.9-.2-.4A7 7 0 0 1 12 5z" fill="currentColor"/></svg>Invia su WhatsApp</a>
+            <button type="button" class="tasto tasto--carta" data-azzera hidden>Azzera</button>
+          </div>
+          <p class="conto__nota">Il messaggio si apre sul tuo WhatsApp, già scritto. Il totale è solo un conto veloce.</p>
+        </section>
+      </div>
+
+      <!-- PRENOTA -->
+      <section class="blocco blocco--prenota" id="prenota" aria-labelledby="t-prenota" data-foto="2">
+        <div class="taglio" aria-hidden="true"><svg class="forbici" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.7 20 18M8.5 16.3 20 6"/></svg><span class="taglio__linea"></span></div>
+        <h2 class="gtitolo" id="t-prenota">Prenota</h2>
+        <p class="penna penna--nota">Un tavolo, oppure la pizza da portare via.</p>
+        <form class="biglietto" id="prenota-form" autocomplete="off">
+          <fieldset class="biglietto__tipo">
+            <legend>Come vuoi</legend>
+            <label class="scelta"><input type="radio" name="tipo" value="tavolo" checked><span>Al tavolo</span></label>
+            <label class="scelta"><input type="radio" name="tipo" value="asporto"><span>Da portare via</span></label>
+          </fieldset>
+          <div class="campo">
+            <label for="p-giorno">Giorno</label>
+            <select id="p-giorno" name="giorno" required><option value="">Scegli il giorno</option></select>
+          </div>
+          <div class="biglietto__due">
+            <div class="campo">
+              <label for="p-ora">Ora</label>
+              <select id="p-ora" name="ora" required>
+                <option value="">Ora</option>
+                <option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option>
+              </select>
+            </div>
+            <div class="campo" data-persone>
+              <label for="p-persone">Persone</label>
+              <input id="p-persone" name="persone" type="number" inputmode="numeric" min="1" max="20" value="2" required>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="p-nome">A nome di</label>
+            <input id="p-nome" name="nome" type="text" autocomplete="given-name" maxlength="40" required>
+          </div>
+          <p class="biglietto__nota" data-prenota-nota hidden></p>
+          <button type="submit" class="tasto tasto--brace biglietto__invia"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.7 12.9l-.4-.2-2 .5.5-1.9-.2-.4A7 7 0 0 1 12 5z" fill="currentColor"/></svg>Invia su WhatsApp</button>
+          <p class="conto__nota">Si apre WhatsApp con il messaggio già scritto. Non è una prenotazione finché Murzendi non risponde. Se preferisci, <a href="tel:+393770882035">chiama il 377 088 2035</a>.</p>
+        </form>
+      </section>
+
+      <!-- ORARI -->
+      <section class="blocco blocco--orari" id="orari" aria-labelledby="t-orari" data-foto="0">
+        <div class="taglio" aria-hidden="true"><svg class="forbici" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.7 20 18M8.5 16.3 20 6"/></svg><span class="taglio__linea"></span></div>
+        <h2 class="gtitolo" id="t-orari">Orari</h2>
+        <p class="penna penna--nota">Pizzette ogni sera, dalle 18:00 alle 21:30. Si mangia sul posto o si porta via.</p>
+        <ol class="sett" id="settimana" aria-label="Orari della settimana">
+<li data-giorno="1"><span class="sett__g"><span aria-hidden="true">LUN</span><span class="sr-only">Lunedì</span></span><span class="riga__guida" aria-hidden="true"></span><span class="sett__o"><span class="timbro" data-timbro>Chiuso</span></span></li>
+<li data-giorno="2"><span class="sett__g"><span aria-hidden="true">MAR</span><span class="sr-only">Martedì</span></span><span class="riga__guida" aria-hidden="true"></span><span class="sett__o">18:00 – 21:30</span></li>
+<li data-giorno="3"><span class="sett__g"><span aria-hidden="true">MER</span><span class="sr-only">Mercoledì</span></span><span class="riga__guida" aria-hidden="true"></span><span class="sett__o">18:00 – 21:30</span></li>
+<li data-giorno="4"><span class="sett__g"><span aria-hidden="true">GIO</span><span class="sr-only">Giovedì</span></span><span class="riga__guida" aria-hidden="true"></span><span class="sett__o">18:00 – 21:30</span></li>
+<li data-giorno="5"><span class="sett__g"><span aria-hidden="true">VEN</span><span class="sr-only">Venerdì</span></span><span class="riga__guida" aria-hidden="true"></span><span class="sett__o">18:00 – 21:30</span></li>
+<li data-giorno="6"><span class="sett__g"><span aria-hidden="true">SAB</span><span class="sr-only">Sabato</span></span><span class="riga__guida" aria-hidden="true"></span><span class="sett__o">18:00 – 21:30</span></li>
+<li data-giorno="0"><span class="sett__g"><span aria-hidden="true">DOM</span><span class="sr-only">Domenica</span></span><span class="riga__guida" aria-hidden="true"></span><span class="sett__o">18:00 – 21:30</span></li>
+        </ol>
+
+        <div class="feste" id="feste" data-fino="2027-01-02">
+          <h3 class="feste__titolo">Calendario natalizio</h3>
+          <ul class="feste__lista">
+<li><span class="f__d">21, 22, 23 dicembre</span><span class="riga__guida" aria-hidden="true"></span><span class="f__o">18:00 – 21:30</span></li>
+<li><span class="f__d">24 dicembre, Vigilia</span><span class="riga__guida" aria-hidden="true"></span><span class="f__o"><span class="timbro timbro--s" data-timbro>Chiuso</span></span></li>
+<li><span class="f__d">25 dicembre, Natale</span><span class="riga__guida" aria-hidden="true"></span><span class="f__o"><span class="timbro timbro--s" data-timbro>Chiuso</span></span></li>
+<li><span class="f__d">Dal 26 al 30 dicembre</span><span class="riga__guida" aria-hidden="true"></span><span class="f__o">18:00 – 21:30</span></li>
+<li><span class="f__d">31 dicembre</span><span class="riga__guida" aria-hidden="true"></span><span class="f__o"><span class="timbro timbro--s" data-timbro>Chiuso</span></span></li>
+<li><span class="f__d">1 gennaio, Capodanno</span><span class="riga__guida" aria-hidden="true"></span><span class="f__o"><span class="timbro timbro--s" data-timbro>Chiuso</span></span></li>
+          </ul>
+          <p class="penna penna--nota">Buone feste!</p>
+        </div>
+      </section>
+
+      <!-- I FRATELLI -->
+      <section class="blocco blocco--fratelli" id="fratelli" aria-labelledby="t-fratelli" data-foto="1">
+        <div class="taglio" aria-hidden="true"><svg class="forbici" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.7 20 18M8.5 16.3 20 6"/></svg><span class="taglio__linea"></span></div>
+        <h2 class="gtitolo" id="t-fratelli">Due fratelli</h2>
+        <p class="fratelli__testo">Dietro Murzendi ci sono due fratelli, in un piccolo paese: Marrubiu. Fanno pizza croccante in stile romano, al taglio e tonda.</p>
+        <p class="penna penna--nota">Tanta passione.</p>
+      </section>
+
+      <!-- DOVE -->
+      <section class="blocco blocco--dove" id="dove" aria-labelledby="t-dove" data-foto="0">
+        <div class="taglio" aria-hidden="true"><svg class="forbici" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.7 20 18M8.5 16.3 20 6"/></svg><span class="taglio__linea"></span></div>
+        <h2 class="gtitolo" id="t-dove">Dove siamo</h2>
+        <address class="indirizzo">Via Trento 27<br>09094 Marrubiu (OR)</address>
+        <div class="mappa"><iframe title="Mappa: Murzendi, via Trento 27, Marrubiu" loading="lazy" referrerpolicy="no-referrer" src="https://www.openstreetmap.org/export/embed.html?bbox=8.6317%2C39.7455%2C8.6418%2C39.7523&amp;layer=mapnik&amp;marker=39.7488756%2C8.6367509"></iframe></div>
+        <div class="tasti">
+          <a class="tasto tasto--forno" href="https://www.google.com/maps/dir/?api=1&amp;destination=39.7488756,8.6367509">Apri le indicazioni</a>
+          <a class="tasto tasto--brace" href="tel:+393770882035"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>Chiama</a>
+          <a class="tasto tasto--carta" href="https://wa.me/393770882035"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.7 12.9l-.4-.2-2 .5.5-1.9-.2-.4A7 7 0 0 1 12 5z" fill="currentColor"/></svg>WhatsApp</a>
+        </div>
+        <p class="social">Ci trovi anche su Instagram e Facebook.</p>
+        <div class="tasti">
+          <a class="tasto tasto--carta" href="https://www.instagram.com/murzendi/">Instagram @murzendi</a>
+          <a class="tasto tasto--carta" href="https://www.facebook.com/534147089787181">Facebook</a>
+        </div>
+        <p class="social">Per eventi e catering prepariamo menù su misura, a budget o a persona: scrivici o chiamaci.</p>
+      </section>
+
+      <footer class="chiusura">
+        <svg class="barcode" viewBox="0 0 253 58" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 0h2v58h-2zM7 0h2v58h-2zM12 0h2v58h-2zM16 0h4v58h-4zM23 0h3v58h-3zM30 0h2v58h-2zM35 0h6v58h-6zM44 0h2v58h-2zM51 0h3v58h-3zM56 0h3v58h-3zM62 0h6v58h-6zM73 0h2v58h-2zM79 0h3v58h-3zM85 0h6v58h-6zM96 0h2v58h-2zM102 0h4v58h-4zM108 0h2v58h-2zM112 0h3v58h-3zM117 0h2v58h-2zM123 0h3v58h-3zM130 0h6v58h-6zM140 0h4v58h-4zM147 0h3v58h-3zM152 0h4v58h-4zM159 0h2v58h-2zM164 0h2v58h-2zM169 0h6v58h-6zM178 0h2v58h-2zM183 0h3v58h-3zM189 0h4v58h-4zM198 0h2v58h-2zM203 0h6v58h-6zM213 0h2v58h-2zM219 0h2v58h-2zM223 0h3v58h-3zM230 0h2v58h-2zM235 0h3v58h-3zM240 0h4v58h-4zM246 0h3v58h-3z" fill="currentColor"/></svg>
+        <p class="chiusura__num" aria-hidden="true">377 088 2035</p>
+        <p class="chiusura__bozza">Bozza non ufficiale preparata da Mockly: non è il sito ufficiale di Murzendi. Menu, prezzi, orari, logo e foto sono quelli pubblicati da Murzendi su Instagram e Google Maps e vanno confermati dai titolari prima di qualsiasi uso.</p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Barra di cassa: contatti o comanda, solo sotto i 1000px -->
+  <div class="cassa" id="cassa" role="region" aria-label="Contatti e comanda">
+    <div class="cassa__vuota" data-cassa-vuota>
+      <a class="tasto tasto--brace" href="tel:+393770882035"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>Chiama</a>
+      <a class="tasto tasto--carta" href="https://wa.me/393770882035" data-invia><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.7 12.9l-.4-.2-2 .5.5-1.9-.2-.4A7 7 0 0 1 12 5z" fill="currentColor"/></svg>WhatsApp</a>
+    </div>
+    <div class="cassa__piena" data-cassa-piena hidden>
+      <p class="cassa__riga"><span class="cassa__n"><b data-n>0</b> pezzi</span><span class="cassa__tot" data-tot>0,00 €</span></p>
+      <a class="tasto tasto--brace" href="https://wa.me/393770882035" data-invia><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zm0 2a7 7 0 1 1-3.7 12.9l-.4-.2-2 .5.5-1.9-.2-.4A7 7 0 0 1 12 5z" fill="currentColor"/></svg>Invia comanda</a>
+    </div>
+  </div>
+</body>
+</html>

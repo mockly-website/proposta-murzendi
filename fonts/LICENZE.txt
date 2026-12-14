@@ -1,0 +1,6 @@
+Font ospitati in locale, tutti con SIL Open Font License 1.1 (https://openfontlicense.org):
+- Big Shoulders Display (Patric King / Chicago Design Collective) - vedi OFL-bigshoulders.txt
+- Doto (Oliver Lalan)
+- Courier Prime (Quote-Unquote Apps)
+- Caveat (Impallari Type)
+Fonte dei file: Google Fonts (fonts.google.com).
